@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilosemi.css">
+    <title>Unidades - Mi Página de Aprendizaje</title>
+
+    <style>
+        body { font-family: "Times New Roman"; }
+
+        .botones-unidades {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .botones-unidades button {
+            padding: 10px 25px;
+            margin: 5px;
+            border: none;
+            background-color: #d88ad2;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            font-family: "Times New Roman";
+        }
+
+        .botones-unidades button:hover {
+            background-color: #c26ec0;
+            transform: scale(1.1);
+            transition: 0.2s;
+        }
+
+        .contenedor {
+            display: none;
+            padding: 20px;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .video-card {
+            background: #f8e9fb;
+            padding: 12px;
+            border-radius: 12px;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .video-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 5px 12px rgba(0,0,0,0.25);
+        }
+
+        iframe {
+            width: 100%;
+            height: 220px;
+            border-radius: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>Mi Página de Aprendizaje</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="unidades.html">Unidades</a>
+</nav>
+
+<!-- BOTONES -->
+<div class="botones-unidades">
+    <button onclick="mostrar('unidad1')">Unidad 1</button>
+    <button onclick="mostrar('unidad2')">Unidad 2</button>
+    <button onclick="mostrar('unidad3')">Unidad 3</button>
+    <button onclick="mostrar('unidad4')">Unidad 4</button>
+</div>
+
+<!-- UNIDAD 1 -->
+<section id="unidad1" class="contenedor">
+    <h2 style="text-align:center; color:#5a3e9b;">Distribución Normal</h2>
+    <div class="videos-grid">
+        <div class="video-card"><h3>Video 1</h3>
+            <iframe src="https://www.youtube.com/embed/iePg5wXwWag" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 2</h3>
+            <iframe src="https://www.youtube.com/embed/noS3tgU7_1w" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 3</h3>
+            <iframe src="https://www.youtube.com/embed/P2yxMtyWz6U" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 4</h3>
+            <iframe src="https://www.youtube.com/embed/bH7Iy4G7uw4" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 5</h3>
+            <iframe src="https://www.youtube.com/embed/ipiECXZjBFQ" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 6</h3>
+            <iframe src="https://www.youtube.com/embed/whL9YOgVyBw" allowfullscreen></iframe></div>
+    </div>
+</section>
+
+<!-- UNIDAD 2 -->
+<section id="unidad2" class="contenedor">
+    <h2 style="text-align:center; color:#5a3e9b;">Teoría de Muestreo</h2>
+    <div class="videos-grid">
+        <div class="video-card"><h3>Video 1</h3>
+            <iframe src="https://www.youtube.com/embed/-bWVGa2_bbo" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 2</h3>
+            <iframe src="https://www.youtube.com/embed/UDDMsuqBVRI" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 3</h3>
+            <iframe src="https://www.youtube.com/embed/91NnP70AreE" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 4</h3>
+            <iframe src="https://www.youtube.com/embed/DixA1eCTCV8" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 5</h3>
+            <iframe src="https://www.youtube.com/embed/0AIak0xGly0" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 6</h3>
+            <iframe src="https://www.youtube.com/embed/Fqf3IA-GCOs" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 7</h3>
+            <iframe src="https://www.youtube.com/embed/Wqv8sJaCbB4" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 8</h3>
+            <iframe src="https://www.youtube.com/embed/4lWTuzVvUfQ" allowfullscreen></iframe></div>
+    </div>
+</section>
+
+<!-- UNIDAD 3 -->
+<section id="unidad3" class="contenedor">
+    <h2 style="text-align:center; color:#5a3e9b;">Estimaciones</h2>
+    <div class="videos-grid">
+        <div class="video-card"><h3>Video 1</h3>
+            <iframe src="https://www.youtube.com/embed/Hk_05S7uyds" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 2</h3>
+            <iframe src="https://www.youtube.com/embed/fw6P8UZwVEY" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 3</h3>
+            <iframe src="https://www.youtube.com/embed/gatyOy2DvaA" allowfullscreen></iframe></div>
+    </div>
+</section>
+
+<!-- UNIDAD 4 -->
+<section id="unidad4" class="contenedor">
+    <h2 style="text-align:center; color:#5a3e9b;">Prueba de Hipótesis</h2>
+    <div class="videos-grid">
+        <div class="video-card"><h3>Video 1</h3>
+            <iframe src="https://www.youtube.com/embed/ckkiik-X7fc" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 2</h3>
+            <iframe src="https://www.youtube.com/embed/PlTILtXzAlk" allowfullscreen></iframe></div>
+        <div class="video-card"><h3>Video 3</h3>
+            <iframe src="https://www.youtube.com/embed/gtXQQCie1Ak" allowfullscreen></iframe></div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Mi Plataforma de Estadística Inferencial
+</footer>
+
+<script>
+    function mostrar(id) {
+        document.querySelectorAll('.contenedor').forEach(c => c.style.display = "none");
+        document.getElementById(id).style.display = "block";
+    }
+</script>
+
+</body>
+</html>
+
+
+
